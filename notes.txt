@@ -1,6 +1,0 @@
-run below for virtual environment in powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
-venv\Scripts\Activate.ps1
-
---> install requiremennts before running
---> input 3rd shot password, and email in input keys.py
